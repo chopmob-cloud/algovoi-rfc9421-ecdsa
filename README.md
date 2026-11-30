@@ -40,3 +40,11 @@ Before accepting an ECDSA signature the provider enforces:
   `set_strict_low_s(True)`, off by default for spec interop.
 
 Apache-2.0.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-rfc9421-verifier`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier): the verifier this add-on extends
+- [`algovoi-rfc9421-verifier-go`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-go): the Go RFC 9421 verifier, byte-parity with Python and TypeScript
+- [`algovoi-rfc9421-verifier-rs`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-rs): the Rust RFC 9421 verifier, byte-parity with Python and TypeScript
+<!-- related:end -->
